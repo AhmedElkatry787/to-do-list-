@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>My Tasks</h1>
+      <p id="date-label"></p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-num" id="total">0</span>
+        <span class="stat-text">Total</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-num" id="done-count">0</span>
+        <span class="stat-text">Done</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-num" id="left-count">0</span>
+        <span class="stat-text">Left</span>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="task-input" placeholder="Add a new task..." />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="done">Done</button>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <div class="footer">
+      <span id="footer-text"></span>
+      <button id="clear-btn">Clear Done</button>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
